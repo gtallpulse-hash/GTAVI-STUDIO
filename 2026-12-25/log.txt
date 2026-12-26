@@ -1,0 +1,18 @@
+127.0.0.1 - - [25/Dec/2026 12:03:21] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:21] "GET /gta6-social-renderer.js HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:21] "GET /bebas-neue-latin-400-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:21] "GET /inter-latin-400-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:21] "GET /inter-latin-700-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:21] "GET /beeld-9913523010.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:21] "GET /beeld-6242187147.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:21] "GET /beeld-8602617660.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:22] "GET /beeld-8627101475.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:22] "GET /beeld-6405311035.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:22] "GET /beeld-8344971539.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:22] "GET /beeld-5236288526.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:22] "GET /beeld-1282105874.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:23] "GET /beeld-5102975652.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 12:03:23] "GET /beeld-7777652756.jpg HTTP/1.1" 200 -
+Klaar: gta-6-kersthuis (15.4s, muziek: Digital Lemonade)
+Klaar: gta-6-auto-registreren (15.4s, muziek: Sneaky Snitch)
+Manifest: https://raw.githubusercontent.com/gtallpulse-hash/GTAVI-STUDIO/media/2026-12-25/manifest.json
