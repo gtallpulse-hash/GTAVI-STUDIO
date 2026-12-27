@@ -1,0 +1,20 @@
+127.0.0.1 - - [21/Dec/2026 12:51:43] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:43] "GET /gta6-social-renderer.js HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:43] "GET /bebas-neue-latin-400-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:43] "GET /inter-latin-400-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:43] "GET /inter-latin-700-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:43] "GET /beeld-1818800002.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:43] "GET /beeld-3633966255.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:44] "GET /beeld-1135727392.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:44] "GET /beeld-9003927223.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:44] "GET /beeld-2359783350.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:45] "GET /beeld-8971917389.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:45] "GET /beeld-4859499658.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:45] "GET /beeld-4751279347.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:45] "GET /beeld-2731416761.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:46] "GET /beeld-1603647684.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [21/Dec/2026 12:51:46] "GET /beeld-2731416761.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [21/Dec/2026 12:51:46] "GET /beeld-1603647684.jpg HTTP/1.1" 304 -
+Klaar: wapendepot (15.4s, muziek: Crypto)
+Klaar: tank-glitch (15.4s, muziek: Electrodoodle)
+Manifest: https://raw.githubusercontent.com/gtallpulse-hash/GTAVI-STUDIO/media/2026-12-21/manifest.json

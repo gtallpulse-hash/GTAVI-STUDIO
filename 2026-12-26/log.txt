@@ -1,0 +1,19 @@
+127.0.0.1 - - [26/Dec/2026 11:35:19] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:19] "GET /gta6-social-renderer.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:19] "GET /bebas-neue-latin-400-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:19] "GET /inter-latin-400-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:19] "GET /inter-latin-700-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:19] "GET /beeld-7526080695.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:19] "GET /beeld-6198109380.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:19] "GET /beeld-6915037842.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:20] "GET /beeld-941636569.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:20] "GET /beeld-9678254098.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:21] "GET /beeld-6972284261.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:21] "GET /beeld-4945771188.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:21] "GET /beeld-7727674621.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:21] "GET /beeld-7094282181.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:22] "GET /beeld-6695266339.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 11:35:22] "GET /beeld-6695266339.jpg HTTP/1.1" 304 -
+Klaar: gta-6-focus-uitleg (15.4s, muziek: Hitman)
+Klaar: gta-6-jagen (15.4s, muziek: Rocket)
+Manifest: https://raw.githubusercontent.com/gtallpulse-hash/GTAVI-STUDIO/media/2026-12-26/manifest.json

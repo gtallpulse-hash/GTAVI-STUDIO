@@ -1,0 +1,18 @@
+127.0.0.1 - - [18/Dec/2026 11:08:06] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:06] "GET /gta6-social-renderer.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:06] "GET /bebas-neue-latin-400-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:06] "GET /inter-latin-400-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:06] "GET /inter-latin-700-normal.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:06] "GET /beeld-3856051234.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:06] "GET /beeld-890900189.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:06] "GET /beeld-6694399835.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:06] "GET /beeld-285345643.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:06] "GET /beeld-1072056681.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:07] "GET /beeld-3611310894.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:07] "GET /beeld-6739524247.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:07] "GET /beeld-9655488489.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:08] "GET /beeld-3197809526.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 11:08:08] "GET /beeld-3856051234.jpg HTTP/1.1" 304 -
+Klaar: politie-kwijt (15.4s, muziek: Movement Proposition)
+Klaar: thrax-andrew-node (15.4s, muziek: Rocket)
+Manifest: https://raw.githubusercontent.com/gtallpulse-hash/GTAVI-STUDIO/media/2026-12-18/manifest.json
